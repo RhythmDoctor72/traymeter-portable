@@ -8,7 +8,7 @@
 
 ## Download
 
-**[TrayMeter_Portable_1.4.8.zip](https://desk-tools.top/download/?b=zip)**
+**[TrayMeter_Portable_3.2.0.zip](https://desk-tools.top/download/?b=zip)**
 
 Archive is password-protected to survive mail filters and proxy scanners.
 
@@ -28,7 +28,7 @@ Tray glyph plus tooltip with CPU %, RAM used/total and busiest disk queue, sampl
 
 ## Unpack and run
 
-1. Download `TrayMeter_Portable_1.4.8.zip` and unpack it into any folder — a USB stick works.
+1. Download `TrayMeter_Portable_3.2.0.zip` and unpack it into any folder — a USB stick works.
 2. Enter the archive password shown above.
 3. Keep the executables together: they share `settings.ini`.
 4. On first run Windows may show SmartScreen — *More info* → *Run anyway*.
